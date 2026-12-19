@@ -1,0 +1,9 @@
+Alpha Potato - credits for third-party assets
+
+Sound effects (audio/sfx*.mp3) were edited, layered and mixed from:
+- "Oculus Audio Pack 01" by Oculus VR, LLC (https://developers.meta.com/vr/downloads/package/oculus-audio-pack-1/),
+  licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes: trimmed, pitched, filtered and mixed with other sounds.
+- Kenney Impact Sounds, Interface Sounds, Digital Audio by Kenney (www.kenney.nl), CC0 1.0.
+- SFX Kit (https://github.com/wyzowl/sfx-kit), CC0 1.0.
+Music and musical sound effects are original, rendered with the FluidR3 GM SoundFont (MIT License).
+Fonts: Cubic 11, Galmuri11 (SIL Open Font License 1.1). Flag icons: flag-icons by Panayiotis Lipiridis (MIT License).
