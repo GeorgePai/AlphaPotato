@@ -1,0 +1,5 @@
+/AlphaPotato/*
+  X-Frame-Options: SAMEORIGIN
+  Content-Security-Policy: frame-ancestors 'self'
+/AlphaPotato/d/*
+  Cache-Control: public, max-age=3600, stale-while-revalidate=604800
