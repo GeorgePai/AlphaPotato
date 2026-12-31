@@ -9,7 +9,7 @@ routes = [
 ]
 
 [build]
-command = 'rm -rf dist && mkdir -p dist/AlphaPotato && find . -mindepth 1 -maxdepth 1 ! -name dist ! -name .git ! -name wrangler.toml ! -name .assetsignore ! -name node_modules -exec cp -r -t dist/AlphaPotato {} +'
+command = 'rm -rf dist && mkdir -p dist/AlphaPotato && find . -mindepth 1 -maxdepth 1 ! -name dist ! -name .git ! -name wrangler.toml ! -name .assetsignore ! -name node_modules -exec cp -r -t dist/AlphaPotato {} + && mv dist/AlphaPotato/_headers dist/_headers'
 
 [assets]
 directory = "dist"
